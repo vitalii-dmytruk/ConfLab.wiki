@@ -11,3 +11,4 @@
 1. Gradle 2.9 or higher
 1. Docker
 1. Docker Compose
+1. Xvfb
