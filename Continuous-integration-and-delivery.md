@@ -1,2 +1,2 @@
-# [Requirements](ci-server-requirements)
-# [Jenkins config](jenkins-config)
+1. [Requirements](ci-server-requirements)
+1. [Jenkins config](jenkins-config)
