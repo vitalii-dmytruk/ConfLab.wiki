@@ -8,6 +8,7 @@
   * Copy Artifact Plugin
   * Xvfb plugin
   * Parameterized Trigger plugin
+  * Green Balls
 1. Configure JDK
 1. Configure Gradle installation
 1. Configure Xvfb installation
