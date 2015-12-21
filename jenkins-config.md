@@ -9,6 +9,7 @@
   * Xvfb plugin
   * Parameterized Trigger plugin
   * Green Balls
+  * Email Extension Plugin
 1. Configure JDK
 1. Configure Gradle installation
 1. Configure Xvfb installation
