@@ -4,10 +4,10 @@ To start application you need to create application.properties file near to appl
 Required properties: 
 
 
-**spring.datasource.url=** __url to database__
+**spring.datasource.url=** _url to database_
 
 
-**spring.datasource.username=** __database username__
+**spring.datasource.username=** _database username_
 
 
-**spring.datasource.password=** __database password__
+**spring.datasource.password=** _database password_
