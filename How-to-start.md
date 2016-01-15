@@ -12,6 +12,7 @@ Required properties:
 
 
 e.g.
+
 spring.datasource.url=jdbc:postgresql://localhost:5432/conflab
 
 spring.datasource.username=postgres
