@@ -11,6 +11,7 @@
   * Green Balls
   * Email Extension Plugin
   * Environment Injector Plugin
+  * TextFinder plugin
 1. Configure JDK
 1. Configure Gradle installation
 1. Configure Xvfb installation
